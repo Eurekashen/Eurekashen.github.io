@@ -82,7 +82,7 @@
     return TABLE_OPEN +
       row +
         '<td style="padding:16px;width:34%;vertical-align:middle">' +
-          '<div class="one"><img src="images/' + esc(pub.image) + '" width="250"></div>' +
+          (pub.image ? '<div class="one"><img src="images/' + esc(pub.image) + '" width="250"></div>' : '') +
         '</td>' +
         '<td style="padding:8px;width:80%;vertical-align:middle">' +
           '<span class="papertitle">' + (pub.title || '') + '</span>' +

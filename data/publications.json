@@ -1,6 +1,95 @@
 [
   {
     "category": "scientific",
+    "image": "vanguard.png",
+    "title": "Vanguard: Knowing When to Trust the Draft in Speculative Vision-Language Agents",
+    "authors": [
+      {
+        "name": "Hanqi Mao"
+      },
+      {
+        "name": "Jiajun Fan"
+      },
+      {
+        "name": "Ruihan Guo"
+      },
+      {
+        "name": "Shuaike Shen",
+        "me": true
+      },
+      {
+        "name": "Ziwen Wang"
+      },
+      {
+        "name": "Hui Ren"
+      },
+      {
+        "name": "Xianrui Zhong"
+      },
+      {
+        "name": "Ge Liu"
+      }
+    ],
+    "year": 2026,
+    "links": [
+      {
+        "label": "ArXiv",
+        "url": "https://arxiv.org/abs/2611.23917"
+      }
+    ],
+    "abstract": "Vanguard, a training-free judge that decides whether to accept a small draft model's step or defer to the large target model in vision-language agents, leaving both models unchanged."
+  },
+  {
+    "category": "scientific",
+    "image": "wsp.png",
+    "title": "Language Models Can Rewrite Their Own Weights",
+    "authors": [
+      {
+        "name": "Jiajun Fan"
+      },
+      {
+        "name": "Neil He"
+      },
+      {
+        "name": "Changyi Yang"
+      },
+      {
+        "name": "Andy Mao"
+      },
+      {
+        "name": "Xi Zhu"
+      },
+      {
+        "name": "Chaoran Cheng"
+      },
+      {
+        "name": "Kaiqu Liang"
+      },
+      {
+        "name": "Shuaike Shen",
+        "me": true
+      },
+      {
+        "name": "Zetian Li"
+      },
+      {
+        "name": "Ruihan Guo"
+      },
+      {
+        "name": "Ge Liu"
+      }
+    ],
+    "year": 2026,
+    "links": [
+      {
+        "label": "ArXiv",
+        "url": "https://arxiv.org/abs/2611.21885"
+      }
+    ],
+    "abstract": "Self-rewriting, in which a language model diagnoses its own failures and edits its own weights through reasoning, with no gradients and no training."
+  },
+  {
+    "category": "scientific",
     "image": "perspective.png",
     "featured": true,
     "title": "Towards Human-Led, Agent-Driven Autonomous Laboratories for the Life Sciences",
@@ -322,8 +411,9 @@
         "corr": true
       }
     ],
-    "venue": "Under Review",
+    "venue": "Journal of Chemical Information and Modeling",
     "year": 2025,
+    "published": true,
     "links": [
       {
         "label": "ArXiv",
